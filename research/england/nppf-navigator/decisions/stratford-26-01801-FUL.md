@@ -1,7 +1,7 @@
 # Field south of The Slade, Fenny Compton
 
 - **Decision:** approved, 29 September 2026
-- **Decided by:** Council officer (delegated): Case officer Catherine Gibbons
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01801/FUL
 - **Procedure:** delegated

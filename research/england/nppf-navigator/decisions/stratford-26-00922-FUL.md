@@ -1,7 +1,7 @@
 # Manor Cottage, Upper Quinton
 
 - **Decision:** refused, 17 September 2026
-- **Decided by:** Council officer (delegated): Case officer Lindsey Young
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/00922/FUL
 - **Procedure:** householder

@@ -1,7 +1,7 @@
 # 144 Malthouse Lane, Earlswood
 
 - **Decision:** refused, 2 October 2026
-- **Decided by:** Council officer (delegated): Case officer Kacey Dickinson
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01542/FUL
 - **Procedure:** delegated

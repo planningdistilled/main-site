@@ -1,7 +1,7 @@
 # Hales Farm, Fosse Way, Moreton Morrell
 
 - **Decision:** approved, 7 September 2026
-- **Decided by:** Council officer (delegated): Case officer Ian Guffick
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01558/FUL
 - **Procedure:** delegated

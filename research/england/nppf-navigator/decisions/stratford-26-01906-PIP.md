@@ -1,7 +1,7 @@
 # Forest Farm, Welford Road, Long Marston
 
 - **Decision:** approved, 22 September 2026
-- **Decided by:** Council officer (delegated): Case officer Joshua Cooper
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01906/PIP
 - **Procedure:** delegated

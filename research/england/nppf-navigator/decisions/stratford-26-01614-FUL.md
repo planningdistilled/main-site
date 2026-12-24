@@ -1,7 +1,7 @@
 # Ardencroft, Cloweswood Lane, Earlswood
 
 - **Decision:** refused, 24 September 2026
-- **Decided by:** Council officer (delegated): Case officer Lindsey Young
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01614/FUL
 - **Procedure:** householder

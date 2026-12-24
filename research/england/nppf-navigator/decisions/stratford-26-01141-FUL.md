@@ -1,7 +1,7 @@
 # The Hill, Warwick Road, Stratford-upon-Avon
 
 - **Decision:** approved, 2 October 2026
-- **Decided by:** Council officer (delegated): Case officer Abbey Morris
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01141/FUL
 - **Procedure:** delegated

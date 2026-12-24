@@ -1,7 +1,7 @@
 # Fowlers Dairy, Small Lane, Earlswood
 
 - **Decision:** approved, 18 August 2026
-- **Decided by:** Council officer (delegated): SDC delegated (case officer SL, 18 Aug 2026)
+- **Decided by:** Council officer (delegated): SDC delegated (18 Aug 2026)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01608/FUL
 - **Procedure:** delegated

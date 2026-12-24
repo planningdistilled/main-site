@@ -1,7 +1,7 @@
 # Trinity College, Church Street, Stratford-upon-Avon
 
 - **Decision:** refused, 27 August 2026
-- **Decided by:** Council officer (delegated): Case officer Heather Kenny
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01387/LBC
 - **Procedure:** delegated

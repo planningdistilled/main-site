@@ -1,7 +1,7 @@
 # Land between Clunes and Sundial, Bordon Hill, Stratford-upon-Avon
 
 - **Decision:** approved, 9 September 2026
-- **Decided by:** Council officer (delegated): Interim Head of Development (item withdrawn from 9 Sep 2026 committee as no registered speakers); case officer Abbey Morris
+- **Decided by:** Council officer (delegated): Interim Head of Development (item withdrawn from 9 Sep 2026 committee as no registered speakers)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01588/PIP
 - **Procedure:** delegated

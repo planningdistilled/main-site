@@ -1,7 +1,7 @@
 # Church View, Back Street, Ilmington
 
 - **Decision:** refused, 28 August 2026
-- **Decided by:** Council officer (delegated): Case officer Catherine Gibbons
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01399/PIP
 - **Procedure:** delegated

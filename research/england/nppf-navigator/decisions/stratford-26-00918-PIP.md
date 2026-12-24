@@ -1,7 +1,7 @@
 # Land off Butts Lane, Tanworth-in-Arden
 
 - **Decision:** approved, 11 September 2026
-- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (9 for, 2 abstentions); case officer Ian Guffick
+- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (9 for, 2 abstentions)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/00918/PIP
 - **Procedure:** committee

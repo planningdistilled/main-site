@@ -1,30 +1,30 @@
 {
  "version": 1,
- "builtAt": "2026-10-05T14:43:06.216Z",
+ "builtAt": "2026-12-24T00:00:00.279Z",
  "graph": {
-  "file": "data/graph-5edb3f65c2.json",
+  "file": "data/graph-96cc3c0490.json",
   "id": "nppf-2026-navigator",
   "version": "1",
-  "hash": "5edb3f65c2"
+  "hash": "96cc3c0490"
  },
  "dataset": {
-  "cases": 1064,
+  "cases": 1124,
   "byDecisionMaker": {
    "inspector": 984,
-   "lpa-committee": 38,
+   "lpa-committee": 39,
    "lpa-delegated": 40,
    "secretary-of-state": 2
   },
-  "newestDecisionDate": "2026-10-02",
+  "newestDecisionDate": "2026-10-08",
   "lastHarvest": "2026-10-02T21:42:38+01:00",
   "lettersInCorpus": 1508,
   "awaitingDistillation": 0,
-  "framework2026": 951
+  "framework2026": 1009
  },
  "index": {
-  "file": "data/index-76afed21a0.json",
-  "bytes": 686249,
-  "cases": 1064
+  "file": "data/index-c0628bd1c0.json",
+  "bytes": 745639,
+  "cases": 1124
  },
  "notes": [
   {
@@ -33,9 +33,14 @@
    "cases": 497
   },
   {
-   "file": "data/notes-b41fcbb8c8.json",
-   "bytes": 798727,
-   "cases": 567
+   "file": "data/notes-adb42d6b87.json",
+   "bytes": 897948,
+   "cases": 566
+  },
+  {
+   "file": "data/notes-fa3cbda416.json",
+   "bytes": 157764,
+   "cases": 61
   }
  ],
  "bodies": [
@@ -50,9 +55,9 @@
    "cases": 423
   },
   {
-   "file": "data/bodies-d7bce6ed5e.json",
-   "bytes": 603333,
-   "cases": 313
+   "file": "data/bodies-9cc0031f4f.json",
+   "bytes": 856655,
+   "cases": 373
   }
  ],
  "baseUrl": null

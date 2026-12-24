@@ -1,7 +1,7 @@
 # Land adjoining Coverwell Farm, Pillerton Hersey
 
 - **Decision:** refused, 17 August 2026
-- **Decided by:** Council officer (delegated): Case officer Amy Flute (signed 17 Aug 2026)
+- **Decided by:** Council officer (delegated): SDC delegated (signed 17 Aug 2026)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 25/01271/FUL
 - **Procedure:** delegated

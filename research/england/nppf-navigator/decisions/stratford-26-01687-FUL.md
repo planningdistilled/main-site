@@ -1,7 +1,7 @@
 # The Old School, Stretton-on-Fosse
 
 - **Decision:** approved, 29 September 2026
-- **Decided by:** Council officer (delegated): Case officer Issy Howell
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01687/FUL
 - **Procedure:** delegated

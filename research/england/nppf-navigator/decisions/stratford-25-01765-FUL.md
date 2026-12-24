@@ -1,7 +1,7 @@
 # Land at Banbury Road (B4100), Gaydon
 
 - **Decision:** approved, 17 September 2026
-- **Decided by:** Council officer (delegated): Case officer Neil Hempstead
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 25/01765/FUL
 - **Procedure:** delegated

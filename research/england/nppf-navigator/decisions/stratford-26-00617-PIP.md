@@ -1,7 +1,7 @@
 # Land off Jago Green, Snitterfield Lane, Snitterfield
 
 - **Decision:** approved, 10 September 2026
-- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (6 for, 3 abstentions); case officer Joshua Cooper
+- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (6 for, 3 abstentions)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/00617/PIP
 - **Procedure:** committee

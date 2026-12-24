@@ -1,7 +1,7 @@
 # Land South of Elm Leys, Hunt Hall Lane, Welford-on-Avon
 
 - **Decision:** approved, 10 September 2026
-- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (unanimous); case officer Joseph Brooke
+- **Decided by:** Council planning committee: SDC Planning Committee 9 Sep 2026 (unanimous)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/00772/PIP
 - **Procedure:** committee

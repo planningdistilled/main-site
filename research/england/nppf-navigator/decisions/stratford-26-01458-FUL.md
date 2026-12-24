@@ -1,7 +1,7 @@
 # The Barn, Tithe Barn Lane, Earlswood (Hockley Heath)
 
 - **Decision:** approved, 3 September 2026
-- **Decided by:** Council officer (delegated): Case officer Joshua Cooper (signed off Joe Brooke)
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01458/FUL
 - **Procedure:** delegated

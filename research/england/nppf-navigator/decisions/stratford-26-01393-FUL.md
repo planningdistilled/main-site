@@ -1,7 +1,7 @@
 # Barn adjacent to Stonecroft House, Kineton Road, Oxhill
 
 - **Decision:** approved, 25 August 2026
-- **Decided by:** Council officer (delegated): Case officer Issy Howell
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01393/FUL
 - **Procedure:** delegated

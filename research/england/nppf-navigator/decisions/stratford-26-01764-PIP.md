@@ -1,7 +1,7 @@
 # Pittern Hill Riding School, Pittern Hill, Kineton
 
 - **Decision:** approved, 25 August 2026
-- **Decided by:** Council officer (delegated): Case officer Sarah Flaherty (report 12 Aug; manager 15 Aug 2026)
+- **Decided by:** Council officer (delegated): SDC delegated (report 12 Aug; manager sign-off 15 Aug 2026)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01764/PIP
 - **Procedure:** delegated

@@ -1,7 +1,7 @@
 # Tacna, Broad Lane, Tanworth-in-Arden
 
 - **Decision:** refused, 11 September 2026
-- **Decided by:** Council officer (delegated): Case officer Lindsey Young
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01310/FUL
 - **Procedure:** householder

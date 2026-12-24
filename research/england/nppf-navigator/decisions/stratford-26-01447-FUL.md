@@ -1,7 +1,7 @@
 # Bridge Farm, Birmingham Road, Kings Coughton
 
 - **Decision:** approved, 28 September 2026
-- **Decided by:** Council officer (delegated): Case officer Sarah Leach
+- **Decided by:** Council officer (delegated): SDC delegated
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 26/01447/FUL
 - **Procedure:** delegated

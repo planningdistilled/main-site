@@ -1,7 +1,7 @@
 # Petrol Filling Station, 95 High Street, Bidford-on-Avon
 
 - **Decision:** approved, 27 August 2026
-- **Decided by:** Council planning committee: SDC Planning Committee 26 Aug 2026 (7 for, 3 against); case officer Eleanor Bass
+- **Decided by:** Council planning committee: SDC Planning Committee 26 Aug 2026 (7 for, 3 against)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 24/03145/FUL
 - **Procedure:** committee

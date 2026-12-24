@@ -1,7 +1,7 @@
 # Home Farm, Land off A423, Southam
 
 - **Decision:** approved, 26 August 2026
-- **Decided by:** Council planning committee: SDC Planning Committee 26 Aug 2026 (5 for, 2 against, 1 abstention); case officer Stuart Flaherty
+- **Decided by:** Council planning committee: SDC Planning Committee 26 Aug 2026 (5 for, 2 against, 1 abstention)
 - **Authority:** Stratford-on-Avon (West Midlands)
 - **Application reference:** 25/00346/OUT
 - **Procedure:** committee
